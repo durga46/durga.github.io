@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Durgadevi P — AI Engineer Portfolio</title>
+  <meta name="description" content="Portfolio of Durgadevi P — Software Engineer experienced in AI-driven solutions, LLMs, RAG, and full-stack web applications." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Particle Canvas Background -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Durga<span class="logo-highlight">devi</span><span class="logo-bracket"> /&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+      </button>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <p class="hero-greeting animate-on-scroll">Hello, I'm</p>
+        <h1 class="hero-name animate-on-scroll">Durgadevi <span class="text-gradient">P</span></h1>
+        <div class="hero-title-wrapper animate-on-scroll">
+          <span class="hero-title-static">I'm an </span>
+          <span class="hero-title-typed" id="typed-text"></span>
+          <span class="typed-cursor">|</span>
+        </div>
+        <p class="hero-description animate-on-scroll">
+          Software Engineer experienced in AI-driven solutions and full-stack web applications. 
+          Passionate about leveraging data, automation, and AI to solve real-world problems.
+        </p>
+        <div class="hero-cta animate-on-scroll">
+          <a href="#contact" class="btn btn-primary">
+            <i class="fas fa-paper-plane"></i> Get In Touch
+          </a>
+          <a href="#projects" class="btn btn-outline">
+            <i class="fas fa-code"></i> View Projects
+          </a>
+        </div>
+        <div class="hero-socials animate-on-scroll">
+          <a href="mailto:durgadevi.parameshwaran@gmail.com" class="social-link" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="https://linkedin.com/in/durgadevi-p/" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="tel:+918925109569" class="social-link" aria-label="Phone">
+            <i class="fas fa-phone"></i>
+          </a>
+        </div>
+      </div>
+      <div class="hero-image animate-on-scroll">
+        <div class="hero-image-wrapper">
+          <div class="hero-image-glow"></div>
+          <img src="assets/profile.png" alt="Durgadevi P - AI Engineer" />
+          <div class="hero-image-ring"></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <a href="#about">
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+        <span>Scroll Down</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">
+        <span class="section-number">01.</span> About Me
+      </h2>
+      <div class="about-grid">
+        <div class="about-text animate-on-scroll">
+          <p>
+            I'm a <strong>Software Engineer</strong> specializing in AI-driven solutions and full-stack web applications. 
+            I build scalable backend systems, integrate machine learning models, and develop responsive user interfaces.
+          </p>
+          <p>
+            My passion lies in leveraging <strong>LLMs</strong>, <strong>RAG</strong>, and <strong>automation</strong> 
+            to solve real-world problems in the healthcare domain and beyond.
+          </p>
+          <p>
+            Currently working at <strong>S10 Healthcare Solutions</strong>, I focus on implementing multi-agent 
+            solutions using LangGraph and optimizing Speech-to-Text and Text-to-Speech systems.
+          </p>
+        </div>
+        <div class="about-stats animate-on-scroll">
+          <div class="stat-card">
+            <div class="stat-number" data-target="2">0</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="5">0</div>
+            <div class="stat-label">Projects Completed</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="2">0</div>
+            <div class="stat-label">Certifications</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="8">0</div>
+            <div class="stat-label">CGPA Scored</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">
+        <span class="section-number">02.</span> Experience
+      </h2>
+      <div class="timeline">
+        <!-- Experience 1 -->
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-title">Software Engineer</h3>
+                <p class="timeline-company"><i class="fas fa-building"></i> S10 Healthcare Solutions Ltd., India</p>
+              </div>
+              <span class="timeline-date"><i class="far fa-calendar-alt"></i> Apr 2025 – Present</span>
+            </div>
+            <ul class="timeline-details">
+              <li>Focuses on AI/ML projects in the healthcare domain</li>
+              <li>Implements multi-agent solutions using LangGraph for task orchestration</li>
+              <li>Optimizes Speech-to-Text (STT) and Text-to-Speech (TTS) systems</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag">AI/ML</span>
+              <span class="tag">LangGraph</span>
+              <span class="tag">Healthcare</span>
+              <span class="tag">STT/TTS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience 2 -->
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-title">AI Intern</h3>
+                <p class="timeline-company"><i class="fas fa-building"></i> S10 Healthcare Solutions Ltd., India</p>
+              </div>
+              <span class="timeline-date"><i class="far fa-calendar-alt"></i> Oct 2024 – Mar 2025</span>
+            </div>
+            <ul class="timeline-details">
+              <li>Developed AI-driven applications using Python, LLMs, and RAG</li>
+              <li>Built interactive web apps using Flask and Streamlit</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag">Python</span>
+              <span class="tag">LLMs</span>
+              <span class="tag">RAG</span>
+              <span class="tag">Flask</span>
+              <span class="tag">Streamlit</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience 3 -->
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-title">Data Science and Business Analyst</h3>
+                <p class="timeline-company"><i class="fas fa-building"></i> Ideas2IT Technologies, India</p>
+              </div>
+              <span class="timeline-date"><i class="far fa-calendar-alt"></i> Nov 2023 – May 2024</span>
+            </div>
+            <ul class="timeline-details">
+              <li>Handled data preprocessing, EDA, and visualization to provide business insights</li>
+              <li>Developed dashboards and reports for stakeholders</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag">Data Science</span>
+              <span class="tag">EDA</span>
+              <span class="tag">Dashboards</span>
+              <span class="tag">Business Intelligence</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">
+        <span class="section-number">03.</span> Projects
+      </h2>
+      <div class="projects-grid">
+
+        <div class="project-card animate-on-scroll">
+          <div class="project-card-inner">
+            <div class="project-icon"><i class="fas fa-microphone-alt"></i></div>
+            <h3 class="project-title">AI-Driven Interview Platform</h3>
+            <p class="project-description">
+              Uses GPT-4o mini, Whisper (STT), and Deepgram (TTS) for dynamic interview generation and real-time feedback.
+            </p>
+            <div class="project-tech">
+              <span>GPT-4o mini</span>
+              <span>Whisper</span>
+              <span>Deepgram</span>
+              <span>Python</span>
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+        <div class="project-card animate-on-scroll">
+          <div class="project-card-inner">
+            <div class="project-icon"><i class="fas fa-calendar-check"></i></div>
+            <h3 class="project-title">AI-Driven Scheduler Application</h3>
+            <p class="project-description">
+              Full-stack patient appointment system with Telephony AI integration via Telnyx for automated scheduling.
+            </p>
+            <div class="project-tech">
+              <span>React</span>
+              <span>TypeScript</span>
+              <span>Node.js</span>
+              <span>MySQL</span>
+              <span>Telnyx</span>
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+        <div class="project-card animate-on-scroll">
+          <div class="project-card-inner">
+            <div class="project-icon"><i class="fas fa-user-tag"></i></div>
+            <h3 class="project-title">Gender Classification Using DeepFace</h3>
+            <p class="project-description">
+              A deep learning model that predicts gender based on facial features using the DeepFace framework.
+            </p>
+            <div class="project-tech">
+              <span>Deep Learning</span>
+              <span>DeepFace</span>
+              <span>Python</span>
+              <span>CNN</span>
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+        <div class="project-card animate-on-scroll">
+          <div class="project-card-inner">
+            <div class="project-icon"><i class="fas fa-pen-nib"></i></div>
+            <h3 class="project-title">Digitizing Handwritten Data</h3>
+            <p class="project-description">
+              OCR project using Tesseract, Google Cloud Vision, CNNs, CRNNs, and OpenCV for handwriting recognition.
+            </p>
+            <div class="project-tech">
+              <span>OCR</span>
+              <span>Tesseract</span>
+              <span>Cloud Vision</span>
+              <span>OpenCV</span>
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+        <div class="project-card animate-on-scroll">
+          <div class="project-card-inner">
+            <div class="project-icon"><i class="fas fa-wind"></i></div>
+            <h3 class="project-title">Indoor Air Quality Modelling (IoT)</h3>
+            <p class="project-description">
+              Real-time monitoring and trend prediction using PM2.5, CO2, and VOC sensors with IoT integration.
+            </p>
+            <div class="project-tech">
+              <span>IoT</span>
+              <span>Sensors</span>
+              <span>ML</span>
+              <span>Python</span>
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">
+        <span class="section-number">04.</span> Skills
+      </h2>
+      <div class="skills-container">
+        <div class="skill-category animate-on-scroll">
+          <div class="skill-category-header">
+            <i class="fas fa-code"></i>
+            <h3>Programming & Analysis</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item"><i class="fab fa-python"></i><span>Python</span></div>
+            <div class="skill-item"><i class="fas fa-database"></i><span>SQL</span></div>
+            <div class="skill-item"><i class="fab fa-js-square"></i><span>JavaScript</span></div>
+            <div class="skill-item"><i class="fas fa-chart-line"></i><span>NumPy</span></div>
+            <div class="skill-item"><i class="fas fa-table"></i><span>Pandas</span></div>
+          </div>
+        </div>
+
+        <div class="skill-category animate-on-scroll">
+          <div class="skill-category-header">
+            <i class="fas fa-robot"></i>
+            <h3>AI Tools & Techniques</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item"><i class="fas fa-project-diagram"></i><span>LangGraph</span></div>
+            <div class="skill-item"><i class="fas fa-link"></i><span>LangChain</span></div>
+            <div class="skill-item"><i class="fas fa-user-cog"></i><span>AI Agents</span></div>
+            <div class="skill-item"><i class="fas fa-search"></i><span>RAG</span></div>
+          </div>
+        </div>
+
+        <div class="skill-category animate-on-scroll">
+          <div class="skill-category-header">
+            <i class="fas fa-chart-bar"></i>
+            <h3>Visualization Tools</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item"><i class="fas fa-chart-pie"></i><span>Power BI</span></div>
+            <div class="skill-item"><i class="fas fa-tachometer-alt"></i><span>Apache Superset</span></div>
+          </div>
+        </div>
+
+        <div class="skill-category animate-on-scroll">
+          <div class="skill-category-header">
+            <i class="fas fa-brain"></i>
+            <h3>Key Skills</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item"><i class="fas fa-network-wired"></i><span>Deep Learning</span></div>
+            <div class="skill-item"><i class="fas fa-cogs"></i><span>Machine Learning</span></div>
+            <div class="skill-item"><i class="fas fa-comments"></i><span>LLMs</span></div>
+            <div class="skill-item"><i class="fas fa-chart-area"></i><span>Data Visualization</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Certifications Section -->
+  <section class="section" id="education">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">
+        <span class="section-number">05.</span> Education & Certifications
+      </h2>
+      <div class="edu-grid">
+        <div class="edu-card animate-on-scroll">
+          <div class="edu-card-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3>B.Tech in AI & Data Science</h3>
+          <p class="edu-institution">Saveetha Engineering College</p>
+          <p class="edu-date"><i class="far fa-calendar-alt"></i> Jan 2020 – Jan 2024</p>
+          <div class="edu-badge">CGPA: 8.4</div>
+        </div>
+
+        <div class="edu-card animate-on-scroll">
+          <div class="edu-card-icon"><i class="fab fa-google"></i></div>
+          <h3>Google Data Analytics Professional Certificate</h3>
+          <p class="edu-institution">Coursera</p>
+          <div class="edu-badge cert-badge">Certified</div>
+        </div>
+
+        <div class="edu-card animate-on-scroll">
+          <div class="edu-card-icon"><i class="fab fa-microsoft"></i></div>
+          <h3>Azure AI Fundamentals (AI-900)</h3>
+          <p class="edu-institution">Microsoft</p>
+          <div class="edu-badge cert-badge">Certified</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">
+        <span class="section-number">06.</span> Get In Touch
+      </h2>
+      <div class="contact-wrapper animate-on-scroll">
+        <p class="contact-text">
+          I'm always open to new opportunities, collaborations, and conversations about AI and technology. 
+          Feel free to reach out!
+        </p>
+        <div class="contact-cards">
+          <a href="mailto:durgadevi.parameshwaran@gmail.com" class="contact-card">
+            <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+            <h4>Email</h4>
+            <p>durgadevi.parameshwaran@gmail.com</p>
+          </a>
+          <a href="tel:+918925109569" class="contact-card">
+            <div class="contact-card-icon"><i class="fas fa-phone"></i></div>
+            <h4>Phone</h4>
+            <p>+91 8925109569</p>
+          </a>
+          <a href="https://linkedin.com/in/durgadevi-p/" target="_blank" rel="noopener" class="contact-card">
+            <div class="contact-card-icon"><i class="fab fa-linkedin-in"></i></div>
+            <h4>LinkedIn</h4>
+            <p>linkedin.com/in/durgadevi-p</p>
+          </a>
+        </div>
+        <a href="mailto:durgadevi.parameshwaran@gmail.com" class="btn btn-primary btn-lg">
+          <i class="fas fa-paper-plane"></i> Say Hello
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed & Built by <span class="text-gradient">Durgadevi P</span></p>
+      <p class="footer-sub">&copy; 2026. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
